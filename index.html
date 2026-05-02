@@ -1,0 +1,53 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto-Battler Arena</title>
+    <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+    <div class="setup-overlay" id="setupOverlay">
+        <div class="setup-panel">
+            <h2>Preparar Batalha</h2>
+            <p class="setup-description">Monte os times A e B escolhendo quantas entidades de cada classe entram em cada lado.</p>
+            <div class="setup-grid" id="setupGrid"></div>
+            <div class="setup-footer">
+                <div class="setup-total" id="setupTotal">Total de combatentes: 0</div>
+                <button class="start-btn" id="startBattleBtn">Iniciar batalha</button>
+            </div>
+            <div class="setup-warning" id="setupWarning"></div>
+        </div>
+    </div>
+
+    <div class="results-overlay hidden" id="resultsOverlay">
+        <div class="results-panel">
+            <h2>Estatísticas da Partida</h2>
+            <div class="results-summary" id="resultsSummary"></div>
+            <div class="results-winner" id="resultsWinner"></div>
+            <div class="results-list" id="resultsList"></div>
+            <div class="results-actions">
+                <button class="restart-btn" id="rematchBtn">Revanche</button>
+                <button class="start-btn" id="backToSetupBtn">Novo setup</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-container">
+        <div class="canvas-container">
+            <canvas id="gameCanvas" width="800" height="600"></canvas>
+        </div>
+
+        <div class="ui-panel">
+            <div class="ui-header">
+                <h2>Arena Status</h2>
+                <div id="aliveCount">Alive: 0</div>
+                <button class="restart-btn" id="restartBtn">Restart</button>
+            </div>
+            <div class="entity-list" id="entityList"></div>
+        </div>
+    </div>
+
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>
